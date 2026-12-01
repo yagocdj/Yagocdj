@@ -20,7 +20,7 @@ Engenheiro de Software e Desenvolvedor Full-Stack com 4+ anos de experiência no
 - **Frameworks e Bibliotecas:** React Native, Vue.js / Nuxt, Express.js, Node.js, Flask, Spring Boot, TanStack Query (React Query), jQuery
 - **Bancos de Dados e ORMs:** PostgreSQL, MongoDB (NoSQL), Prisma ORM, SQLAlchemy
 - **IA, ML e Dados:** LangChain, Ollama, LLMs / SLMs, Processamento de Linguagem Natural (PLN), Scikit-learn, Pandas, NumPy, OpenCV
-- **Dev. Assistido por IA:** Claude Code, GitHub Copilot, Spec-Driven Development
+- **Dev. Assistido por IA:** Claude Code, Cursor, Antigravity CLI, GitHub Copilot, Spec-Driven Development
 - **Ferramentas e Práticas:** Git, GitLab, Docker, CI/CD, APIs RESTful, Swagger, Jest, React Native Testing Library, Vitest, Unittest, Clean Architecture, SOLID, Scrum, Kanban
 - **Idiomas:** Português (nativo); Inglês (C2 - EF SET 73/100, [validar](https://cert.efset.org/pt/b7vUK5))
 
